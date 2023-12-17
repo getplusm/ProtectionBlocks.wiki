@@ -23,4 +23,7 @@
   <tr>
     <td>protectionblocks.command.deposit.other - Access to the 'deposit' for other players</td>
   </tr>
+  <tr>
+    <td>protectionblocks.bypass.region.manipulation - Access to the manipulation in regions</td>
+  </tr>
 </table>
