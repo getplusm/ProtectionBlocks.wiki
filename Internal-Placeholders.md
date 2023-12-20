@@ -37,6 +37,7 @@ There is a bunch of placeholders related to certain plugin objects, which you ca
 * `%region_block_hologram_template%` - Block hologram template name.
 * `%region_block_hologram_enabled%` - Block hologram enabled (return YES or NO).
 * `%region_block_hologram_in_region%` - Block hologram in region (return YES or NO).
+* `%region_block_worlds%` - The worlds setting (returns the name of the worlds separated by commas).
 #### Region Block Breakers Placeholders:
 
 * `%region_block_breaker_damage_type%` - Damage type name.
