@@ -6,5 +6,8 @@
 * [📋Commands](Commands)
 * [📝Permissions](Permissions)
 
-# 👀 Other
+# 🧩 Integrations
 * [🌠Placeholders](Placeholders)
+
+# 👀 Other
+* 📗 [Internal Placeholders](Internal-Placeholders)
