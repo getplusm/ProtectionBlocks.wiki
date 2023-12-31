@@ -3,7 +3,7 @@
     <th><h2>Commands</h2></th>
   </tr>
   <tr>
-    <td>/protectionblocks- Main command</td>
+    <td>/protectionblocks - Main command</td>
   </tr>
   <tr>
     <td>/protectionblocks editor - Editor</td>
