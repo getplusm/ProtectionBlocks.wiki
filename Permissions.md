@@ -14,11 +14,17 @@
   <tr>
     <td>protectionblocks.command.editor - Access to the 'editor' sub-command</td>
   </tr>
-<tr>
-<td>protectionblocks.command.give- Access to the 'give' sub-command</td>
-</tr>
   <tr>
-    <td>protectionblocks.command.deposit- Access to the 'deposit' sub-command</td>
+  <td>protectionblocks.command.give - Access to the 'give' sub-command</td>
+  </tr>
+  <tr>
+  <td>protectionblocks.command.teleport - Access to the 'teleport' sub-command</td>
+  </tr>
+  <tr>
+  <td>protectionblocks.command.menu - Access to the 'menu' sub-command</td>
+  </tr>
+  <tr>
+    <td>protectionblocks.command.deposit - Access to the 'deposit' sub-command</td>
   </tr>
   <tr>
     <td>protectionblocks.command.deposit.other - Access to the 'deposit' for other players</td>
